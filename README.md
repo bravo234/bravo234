@@ -1,0 +1,43 @@
+<h1 align="center">¡Hola! Soy Gabriel 👋</h1>
+<h3 align="center">Desarrollador Full-Stack JavaScript · Disponible para trabajo remoto</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+---
+
+### 🧑‍💻 Sobre mí
+
+- 🌎 Vivo en Chile y trabajo de forma **100 % remota**.
+- 🎯 Busco mi primer rol como **desarrollador Full-Stack / Frontend Jr.**
+- 🌱 Ahora mismo estoy aprendiendo **TypeScript** y **testing con Vitest**.
+- 💬 Hablo español nativo e inglés (nivel: _edita esto_).
+
+### 🚀 Proyectos destacados
+
+| Proyecto | Qué demuestra | Tecnologías | Demo |
+|---|---|---|---|
+| [**Landing Page**](https://github.com/bravo234/landing-page) | Maquetación responsive, accesibilidad, JS del DOM | HTML · CSS · JS | [Ver demo](https://bravo234.github.io/landing-page/) |
+| [**App del Clima**](https://github.com/bravo234/app-clima) | React, hooks, consumo de APIs, manejo de errores | React · Vite · Open-Meteo | [Ver demo](https://bravo234.github.io/app-clima/) |
+| [**Gestor de Tareas (CRUD)**](https://github.com/bravo234/crud-tareas) | API REST, base de datos, validación, full-stack | React · Express · SQLite | Ver README |
+
+### 📊 Estadísticas
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=bravo234&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bravo234&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+### 📫 Contacto
+
+- 💼 LinkedIn: _pega aquí tu enlace de LinkedIn_
+- ✉️ Email: _tu-correo@ejemplo.com_
+- 🌐 Portafolio: [bravo234.github.io/landing-page](https://bravo234.github.io/landing-page/)
