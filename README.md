@@ -26,6 +26,7 @@
 
 | Proyecto | Qué demuestra | Tecnologías | Demo |
 |---|---|---|---|
+| [**Kiosko · Marketplace**](https://github.com/bravo234/landing-page/tree/main/marketplace) | SPA de compraventa: buscador con sugerencias, filtros en la URL, ficha de producto, carrito | JavaScript · SPA | [Ver demo](https://bravo234.github.io/landing-page/marketplace/) |
 | [**Tienda Online**](https://github.com/bravo234/tienda-online) | E-commerce con carrito, filtros, Context + useReducer, tests | React · Vite · node:test | [Ver demo](https://bravo234.github.io/tienda-online/) |
 | [**Kanban**](https://github.com/bravo234/kanban-ts) | Drag & drop nativo, tipado estricto, accesibilidad | React · TypeScript | [Ver demo](https://bravo234.github.io/kanban-ts/) |
 | [**API Auth JWT**](https://github.com/bravo234/api-auth-jwt) | Registro/login, bcrypt, rutas protegidas, seguridad, 9 tests | Node · Express · JWT · SQLite | Ver README |
