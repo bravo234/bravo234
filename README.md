@@ -3,6 +3,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
@@ -25,6 +26,9 @@
 
 | Proyecto | Qué demuestra | Tecnologías | Demo |
 |---|---|---|---|
+| [**Tienda Online**](https://github.com/bravo234/tienda-online) | E-commerce con carrito, filtros, Context + useReducer, tests | React · Vite · node:test | [Ver demo](https://bravo234.github.io/tienda-online/) |
+| [**Kanban**](https://github.com/bravo234/kanban-ts) | Drag & drop nativo, tipado estricto, accesibilidad | React · TypeScript | [Ver demo](https://bravo234.github.io/kanban-ts/) |
+| [**API Auth JWT**](https://github.com/bravo234/api-auth-jwt) | Registro/login, bcrypt, rutas protegidas, seguridad, 9 tests | Node · Express · JWT · SQLite | Ver README |
 | [**Landing Page**](https://github.com/bravo234/landing-page) | Maquetación responsive, accesibilidad, JS del DOM | HTML · CSS · JS | [Ver demo](https://bravo234.github.io/landing-page/) |
 | [**App del Clima**](https://github.com/bravo234/app-clima) | React, hooks, consumo de APIs, manejo de errores | React · Vite · Open-Meteo | [Ver demo](https://bravo234.github.io/app-clima/) |
 | [**Gestor de Tareas (CRUD)**](https://github.com/bravo234/crud-tareas) | API REST, base de datos, validación, full-stack | React · Express · SQLite | Ver README |
