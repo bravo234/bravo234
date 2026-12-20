@@ -29,6 +29,9 @@
 | [**Tienda Online**](https://github.com/bravo234/tienda-online) | E-commerce con carrito, filtros, Context + useReducer, tests | React · Vite · node:test | [Ver demo](https://bravo234.github.io/tienda-online/) |
 | [**Kanban**](https://github.com/bravo234/kanban-ts) | Drag & drop nativo, tipado estricto, accesibilidad | React · TypeScript | [Ver demo](https://bravo234.github.io/kanban-ts/) |
 | [**API Auth JWT**](https://github.com/bravo234/api-auth-jwt) | Registro/login, bcrypt, rutas protegidas, seguridad, 9 tests | Node · Express · JWT · SQLite | Ver README |
+| [**Cerro Tostado**](https://github.com/bravo234/landing-cafe) | Landing para cafetería: identidad visual propia, SVG animado, suscripción con precio en vivo | HTML · CSS · JS | [Ver demo](https://bravo234.github.io/landing-cafe/) |
+| [**Cuenta Clara**](https://github.com/bravo234/landing-saas) | Landing SaaS: simulador de retención real, modo oscuro, precios mensual/anual | HTML · CSS · JS | [Ver demo](https://bravo234.github.io/landing-saas/) |
+| [**Bloque Andino**](https://github.com/bravo234/landing-escalada) | Landing deportiva: muro de escalada interactivo, horario filtrable, calculadora de planes | HTML · CSS · SVG · JS | [Ver demo](https://bravo234.github.io/landing-escalada/) |
 | [**Landing Page**](https://github.com/bravo234/landing-page) | Maquetación responsive, accesibilidad, JS del DOM | HTML · CSS · JS | [Ver demo](https://bravo234.github.io/landing-page/) |
 | [**App del Clima**](https://github.com/bravo234/app-clima) | React, hooks, consumo de APIs, manejo de errores | React · Vite · Open-Meteo | [Ver demo](https://bravo234.github.io/app-clima/) |
 | [**Gestor de Tareas (CRUD)**](https://github.com/bravo234/crud-tareas) | API REST, base de datos, validación, full-stack | React · Express · SQLite | Ver README |
